@@ -40,4 +40,4 @@ NOTE: In view of these restrictions an implementation using character
 arrays should be considered. The return codes returned in the last  argument corresponds to their position in ReturnCode starting with 0. A routine will be supplied to directly access the meaning of a return code as a string. When the C interface requires to pass a NULL-pointer, e.g. to choose the default format _”%g”_ when writing floating point elements, the respective argument in the Fortran interfaces is the empty string constant _””_. This is the only way to represent a string of length zero. Passing a variable with all characters set to _””_ will, via the interface transformed into an emtpy C-string _”0”_, which is of length 1, and not to a NULL-pointer.
 
 # Notes for Python programmers #
-Please see PythonWrapper for more information.
+Please see [PythonWrapper](PythonWrapper) for more information.
