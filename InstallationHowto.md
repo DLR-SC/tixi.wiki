@@ -1,7 +1,7 @@
 The TIXI XML Interface is available for Linux and MS-Windows platforms. We currently support TIXI for Windows and Linux, but it can be compiled on many different platforms e.g. Mac OS X, ARM based devices etc.
 
 # Getting TIXI #
-Binaries for Windows and Linux can be downloaded from the [downloads](http://code.google.com/p/tixi/downloads/list) section. In addition, the we provide the source code of the latest release or the development code can be downloaded from the [Git repository](http://code.google.com/p/tixi/source/checkout).
+Binaries for Windows and Linux can be downloaded from the [releases page](https://github.com/DLR-SC/tixi/releases) section.
 
 # Installation #
 Download the installer package and install it. Set the environment variable PATH to the TIXI/lib directory.
