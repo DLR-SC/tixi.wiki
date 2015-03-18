@@ -10,6 +10,5 @@ Welcome to the TIXI Wiki!
  * [Python Wrapper](PythonWrapper)
 
 ## Examples
- * [Python](PythonExamples)
  * [Fortran](Fortran Examples)
  * [C](CExamples)
