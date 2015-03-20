@@ -6,7 +6,7 @@ You can find the most recent version of the code in our [repository](http://code
 
 # Code #
 
-```
+```fortran
 C
 C	Created: 2010-08-13 Markus Litz <Markus.Litz@dlr.de>
 C       $Id: testf77.f 4392 2011-02-03 08:52:55Z litz_ma $
