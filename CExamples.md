@@ -7,7 +7,7 @@ You can find the most recent version of the code in our [repository](http://code
 
 # Code #
 
-```
+```c
 /* 
 * Copyright (C) 2007-2011 German Aerospace Center (DLR/SC)
 *
