@@ -24,13 +24,12 @@ Download the CMake installer from http://www.cmake.org/ and install it.
 The precompiled 3rd party libraries (2 - 4) for the win32 or
 win64 bit architecture can be downloaded here:
 
-| win32 | win64 |
-|:------|:------|
-| [lib-shared-gcc-vc7.zip](http://code.google.com/p/tixi/downloads/detail?name=lib-shared-gcc-vc7.zip) | [lib-shared-vc10-win64.zip](http://code.google.com/p/tixi/downloads/detail?name=lib-shared-vc10-win64.zip) |
+|       | win32 | win64 |
+|:------|:------|:------|
+|Visual Studio 2010 | [tixi-3rdparty-vc10-win32.zip](http://sourceforge.net/projects/tixi/files/dev-tools/tixi-3rdparty-vc10-win32.zip/download) | [tixi-3rdparty-vc10-win64.zip](http://sourceforge.net/projects/tixi/files/dev-tools/tixi-3rdparty-vc10-win64.zip/download) |
+| Visual Studio 2013 | [tixi-3rdparty-vc12-win32.zip](http://sourceforge.net/projects/tixi/files/dev-tools/tixi-3rdparty-vc12-win32.zip/download) | [tixi-3rdparty-vc12-win64.zip](http://sourceforge.net/projects/tixi/files/dev-tools/tixi-3rdparty-vc12-win64.zip/download) |
 
-Extract the appropriate zip file to e.g. `c:\development\libs`.
-
-In addition, you will need the header files of these libraries to build tixi. Please download the package http://tixi.googlecode.com/files/3rd-party-headers.zip and extract it also to e.g. `c:\development\include`. **Please note that the zip file already contains a include directory!**
+Extract the appropriate zip file to e.g. `c:\development`.
 
 ### Ubuntu / Debian Linux ###
 The required software can be installed via
@@ -41,7 +40,7 @@ Download the CMake installer from http://www.cmake.org/ and install it.
 
 For the other 3rd party libraries, we advise to use homebrew (http://mxcl.github.com/homebrew/)
 which allows an uncomplicated way of installing/compiling external software. Please download and install homebrew. The libraries are then installed via
-> `brew install libxslt libxml2 cunit`
+> `brew install libxslt libxml2`
 
 ## Compiling and Installing ##
 Tixi uses the CMake build system, which can generate build scripts / project files for e.g. MS Visual Studio, Apple XCode, Eclipse CDT, GNU Makefiles and many more.
@@ -49,7 +48,7 @@ Tixi uses the CMake build system, which can generate build scripts / project fil
 CMake uses out-of-source builds, i.e. it uses a different build
 directory than the source directory. After starting the CMake GUI, the locations of the source and the build directory have to be specified.
 
-After pressing "Configure", cmake tries to find the locations of the required libraries automatically. If cmake fails, one can either specify  a global search path `ADD_INCLUDE_PATH` for header files and a path `ADD_LIB_PATH` for libraries. Alternatively, the paths for each library can be set individually. If you've downloaded the precompiled external libraries for Windows, please set the global paths `ADD_INCLUDE_PATH` to e.g. c:\development\include and do the same for `ADD_LIB_PATH` to point to the libraries.
+After pressing "Configure", cmake tries to find the locations of the required 3rd party libraries automatically. If cmake fails, one can either specify a global search path `ADD_INCLUDE_PATH` for header files and a path `ADD_LIB_PATH` for libraries. Alternatively, the paths for each library can be set individually. If you've downloaded the precompiled external libraries for Windows, please set the global paths `ADD_INCLUDE_PATH` to e.g. c:\development\include and do the same for `ADD_LIB_PATH` to point to the libraries.
 
 In the configuration phase, the installation directory can be specified by setting the variable CMAKE\_INSTALL\_PREFIX.
 
