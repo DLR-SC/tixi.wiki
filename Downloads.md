@@ -1,6 +1,6 @@
 ## The current version of TIXI ##
 
-For detailed info on what's new, read the [ReleaseNotes](LastChanges).
+For detailed info on what's new, read the [ReleaseNotes](https://github.com/DLR-SC/tixi/releases).
 
 [System prerequisites and installation howto](InstallationHowto)
 
