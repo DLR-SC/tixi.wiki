@@ -28,6 +28,7 @@ win64 bit architecture can be downloaded here:
 |:------|:------|:------|
 |Visual Studio 2010 | [tixi-3rdparty-vc10-win32.zip](http://sourceforge.net/projects/tixi/files/dev-tools/tixi-3rdparty-vc10-win32.zip/download) | [tixi-3rdparty-vc10-win64.zip](http://sourceforge.net/projects/tixi/files/dev-tools/tixi-3rdparty-vc10-win64.zip/download) |
 | Visual Studio 2013 | [tixi-3rdparty-vc12-win32.zip](http://sourceforge.net/projects/tixi/files/dev-tools/tixi-3rdparty-vc12-win32.zip/download) | [tixi-3rdparty-vc12-win64.zip](http://sourceforge.net/projects/tixi/files/dev-tools/tixi-3rdparty-vc12-win64.zip/download) |
+| Visual Studio 2015 | [tixi-3rdparty-vc2015-win32.zip](http://sourceforge.net/projects/tixi/files/dev-tools/tixi-3rdparty-vc2015-win32.zip/download) | [tixi-3rdparty-vc2015-win64.zip](http://sourceforge.net/projects/tixi/files/dev-tools/tixi-3rdparty-vc2015-win64.zip/download) |
 
 Extract the appropriate zip file to e.g. `c:\development`.
 
