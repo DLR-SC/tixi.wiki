@@ -36,6 +36,10 @@ Extract the appropriate zip file to e.g. `c:\development`.
 The required software can be installed via
 > `sudo apt-get install cmake-qt-gui libxslt1-dev libxml2-dev libcurl4-openssl-dev`
 
+### Fedora Linux ###
+The required software can be installed via
+> `sudo dnf install cmake-gui libxslt-devel libxml2-devel libcurl-devel`
+
 ### Mac OS X ###
 Download the CMake installer from http://www.cmake.org/ and install it.
 
