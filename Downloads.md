@@ -6,7 +6,7 @@ For detailed info on what's new, read the [ReleaseNotes](https://github.com/DLR-
 
 Please make sure that you choose the right package for your PC. Our precompiled packages are shipped with all required libraries, including libxml, libxslt and libcurl. There is no need to install them separately. If you experience any issues, please submit them to our [issue list](https://github.com/DLR-SC/tixi/issues).
 
-## Windows ##
+## Windows, MacOS (Darwin) ##
 
 Download the Windows binaries from the [releases page](https://github.com/DLR-SC/tixi/releases)
 
@@ -15,7 +15,7 @@ Download the Windows binaries from the [releases page](https://github.com/DLR-SC
 
 ## Linux ##
 
-Binary packages of TIXI for the common Linux distributions can be downloaded from our [Open Build Service site](https://software.opensuse.org/download.html?project=home%3Amartinsiggel&package=tixi) or the [releases page](https://github.com/DLR-SC/tixi/releases).
+Binary packages of TIXI for the common Linux distributions can be downloaded from our [Open Build Service site]https://software.opensuse.org//download.html?project=science%3Adlr&package=tixi3).
 
 
 ## Source Code ##
