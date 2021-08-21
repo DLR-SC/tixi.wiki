@@ -15,7 +15,7 @@ Download the Windows binaries from the [releases page](https://github.com/DLR-SC
 
 ## Linux ##
 
-Binary packages of TIXI for the common Linux distributions can be downloaded from our [Open Build Service site]https://software.opensuse.org//download.html?project=science%3Adlr&package=tixi3).
+Binary packages of TIXI for the common Linux distributions can be downloaded from our [Open Build Service site](https://software.opensuse.org//download.html?project=science%3Adlr&package=tixi3).
 
 
 ## Source Code ##
